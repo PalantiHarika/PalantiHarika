@@ -1,58 +1,27 @@
-<p align="center">
-  <a href="https://palantiharika.github.io/magic/"><img src="art/library.svg" width="100%" alt="Harika Palanti in a wizard hat at her library desk, with a crystal ball, a bubbling potion, shelves of books and a small owl"></a>
-</p>
+﻿# Harika Palanti
 
-<p align="center"><b>IT Graduate &nbsp;/&nbsp; Python &nbsp;/&nbsp; Data and AI</b></p>
+**Python developer · Backend APIs and applied AI**
 
-<p align="center">
-  <a href="https://palantiharika.github.io/magic/">Portfolio</a> &nbsp;|&nbsp;
-  <a href="https://www.linkedin.com/in/palanti-harika-10471b451">LinkedIn</a> &nbsp;|&nbsp;
-  <a href="mailto:palantiharika2106@gmail.com">Email</a>
-</p>
+I graduated in Information Technology from VVIT in 2026. I’m looking for a junior Python backend role. My projects explore questions like how to handle conflicting edits, catch bad payment records and trace an answer back to a PDF page.
 
-Welcome to the Starlight Library. I'm an Information Technology graduate who likes turning messy things, like receipts, X-rays and long PDFs, into clear answers. I'm looking for an opportunity where I can build my skills and contribute to the growth of the organization.
+[Portfolio](https://palantiharika.github.io/) · [Résumé](https://palantiharika.github.io/magic/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/palanti-harika-10471b451/) · [Email](mailto:palantiharika2106@gmail.com)
 
-<p align="center"><img src="art/stars.svg" width="100%" alt="My last year on GitHub, drawn as a night sky"></p>
+## Projects
 
-### The potion shelf
+| Project | Engineering decision | Tools |
+| --- | --- | --- |
+| [QueueDesk](https://github.com/PalantiHarika/queuedesk) | Check a ticket’s version before saving an edit. Record successful changes in the same transaction. | FastAPI, SQLite, pytest |
+| [Smart Receipt Scanner](https://github.com/PalantiHarika/smart-receipt-scanner) | Flag repeated payments for manual review when the amount and date cannot identify a single receipt. | OpenCV, Tesseract, PostgreSQL |
+| [LedgerCheck](https://github.com/PalantiHarika/ledgercheck) | Sum minor units separately for each currency and reject duplicate references before import. | Python, CSV, SQL |
+| [Knowledge Graph Builder](https://github.com/PalantiHarika/knowledge-graph-builder) | Preserve page references during PDF extraction and limit retrieval to a chosen document. | LangChain, Neo4j, Streamlit |
+| [Chest X-ray classification](https://github.com/PalantiHarika/Pneumonia-Detection-Using-DenseNet121) | My role on the four-person college team was preparing the images for training. | Keras, TensorFlow, NumPy |
 
-<img src="art/potion-code.svg" width="32" align="center" alt=""> &nbsp;**Programming:** Python, C, HTML, CSS
+## Technical skills
 
-<img src="art/potion-data.svg" width="32" align="center" alt=""> &nbsp;**Data:** PostgreSQL, Pandas, NumPy
+- **Backend** — Python, FastAPI, REST APIs, PostgreSQL, SQLite
+- **Data and AI** — pandas, NumPy, OpenCV, Tesseract OCR, LangChain, Neo4j, TensorFlow
+- **Development** — Git, pytest, GitHub Actions, Jupyter Notebook
 
-<img src="art/potion-brain.svg" width="32" align="center" alt=""> &nbsp;**Machine learning:** TensorFlow, Keras, Scikit-learn, transfer learning
+## Starlight Library
 
-<img src="art/potion-images.svg" width="32" align="center" alt=""> &nbsp;**Reading images:** OpenCV, Tesseract OCR
-
-<img src="art/potion-charts.svg" width="32" align="center" alt=""> &nbsp;**Dashboards:** Power BI, Tableau, Excel
-
-<img src="art/potion-spark.svg" width="32" align="center" alt=""> &nbsp;**Brewing now:** Generative AI, LangChain, RAG, Neo4j
-
-### The spellbooks
-
-<p align="center">
-  <a href="https://github.com/PalantiHarika/Pneumonia-Detection-Using-DenseNet121"><img src="art/book-pneumonia.svg" width="49%" alt="Pneumonia Detection: sorts chest X-rays into pneumonia or normal"></a>
-  <a href="https://github.com/PalantiHarika/smart-receipt-scanner"><img src="art/book-receipts.svg" width="49%" alt="Smart Receipt Scanner: reads the shop, date and total from a photo"></a>
-  <a href="https://github.com/PalantiHarika/knowledge-graph-builder"><img src="art/book-graph.svg" width="99%" alt="Knowledge Graph Builder: turns PDFs into a map of facts you can question"></a>
-</p>
-
-<details>
-<summary><b>Open the notes</b></summary>
-
-<br>
-
-| Spellbook | What I worked on |
-|---|---|
-| **Pneumonia Detection** | A college team project with DenseNet121. I resized, rescaled and augmented 5,216 training X-rays with Keras. |
-| **Smart Receipt Scanner** | Cleans the photo, reads the text and picks out the details. You check them before they are saved to PostgreSQL. |
-| **Knowledge Graph Builder** | First version. Pulls facts out of each PDF page, links them in Neo4j and answers only from those facts. |
-
-</details>
-
-### Try some magic
-
-**[Look into the crystal ball](https://palantiharika.github.io/magic/#fit)** with your job description and see how I fit.<br>
-**[Take a night flight](https://palantiharika.github.io/magic/#play)** on a flying book and catch 100 grains of stardust.<br>
-**[Listen to the stars](https://palantiharika.github.io/magic/#story)** tell my story in eight short chapters.
-
-<sub>The night sky above is redrawn every morning by [a small Python script](stars.py).</sub>
+[![Visit the interactive library](art/library.svg)](https://palantiharika.github.io/magic/library.html)
